@@ -1,1 +1,1 @@
-Welcome to the ScamazingGame wiki!
+![](https://i.ibb.co/dBnGCqS/diagram.jpg)
